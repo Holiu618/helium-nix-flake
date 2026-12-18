@@ -45,11 +45,11 @@ let
   sources = {
     x86_64-linux = {
       arch = "x86_64";
-      hash = "sha256-5mQ6FRkuT1RaXUVuHw4eP/dw+DWGSoMYbkTNUmvtQmM=";
+      hash = "sha256-Bez6BMWjKXBGFWr8y3LDli0hCPpG2VZjmeA6dj0/0/o=";
     };
     aarch64-linux = {
       arch = "arm64";
-      hash = "sha256-RniNXmd+/SpBebWGNb3v73o1zW0R9Jd2imXhtDX6+Gk=";
+      hash = "sha256-OnyFcFCY4c+exTlobpVKfqtKsaY5QC0fG9nlJBC7QQ8=";
     };
   };
   source =
@@ -58,7 +58,7 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "helium";
-  version = "0.23.3.1";
+  version = "0.23.4.1";
 
   src = fetchurl {
     url = "https://github.com/imputnet/helium-linux/releases/download/${finalAttrs.version}/helium-${finalAttrs.version}-${source.arch}_linux.tar.xz";
